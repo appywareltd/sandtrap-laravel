@@ -1,0 +1,33 @@
+{
+    "name": "appywareltd/sandtrap-laravel",
+    "description": "A custom Laravel mail driver that sends emails to SandTrap (sandtrap.io) for testing and inspection.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["laravel", "mail", "email", "sandbox", "testing", "sandtrap"],
+    "homepage": "https://sandtrap.io",
+    "authors": [
+        {
+            "name": "AppyWare Ltd",
+            "homepage": "https://github.com/appywareltd"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "SandTrap\\": "src/"
+        }
+    },
+    "require": {
+        "php": "^8.1",
+        "illuminate/support": "^10.0|^11.0|^12.0",
+        "illuminate/mail": "^10.0|^11.0|^12.0",
+        "guzzlehttp/guzzle": "^7.0"
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "SandTrap\\SandTrapServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "stable"
+}
